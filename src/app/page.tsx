@@ -117,8 +117,8 @@ const skillGroups = [
   {
     title: "Programming & Data",
     skills: [
-      "Python", "SQL", "NumPy", "Pandas", "MySQL",
-      "SQLAlchemy", "ETL", "Power BI"
+      "Python", "SQL", "NumPy", "Pandas", "PostgreSQL",
+      "SQLAlchemy", "ETL","DBMS", "Power BI"
     ],
   },
   {
