@@ -112,36 +112,64 @@ const projects = [
   },
 ];
 
+
 const skillGroups = [
   {
-    title: "Programming",
-    skills: ["Python", "SQL"],
+    title: "Programming & Data",
+    skills: [
+      "Python", "SQL", "NumPy", "Pandas", "MySQL",
+      "SQLAlchemy", "ETL", "Power BI"
+    ],
   },
   {
     title: "Machine Learning",
-    skills: ["Scikit-learn", "Feature Engineering", "Model Evaluation"],
+    skills: [
+      "Scikit-learn", "Supervised Learning", "Unsupervised Learning",
+      "XGBoost", "Ensemble Methods", "PCA",
+      "Feature Engineering", "Cross-Validation",
+      "Hyperparameter Tuning"
+    ],
   },
   {
     title: "Deep Learning",
-    skills: ["PyTorch", "CNN", "Transfer Learning"],
+    skills: [
+      "PyTorch", "CNN", "RNN", "LSTM", "GRU",
+      "Transfer Learning", "Attention", "Transformers", "ViT"
+    ],
   },
   {
-    title: "Computer Vision",
-    skills: ["OpenCV", "Face Recognition", "Object Detection"],
+    title: "Natural Language Processing",
+    skills: [
+      "NLTK", "spaCy", "Hugging Face", "BERT",
+      "Text Processing", "Word Embeddings",
+      "Tokenization", "NER"
+    ],
   },
   {
-    title: "Audio AI",
-    skills: ["Librosa", "MFCC", "Mel Spectrograms", "Audio Signal Processing"],
+    title: "Generative AI & LLMs",
+    skills: [
+      "RAG", "Hybrid Search", "Prompt Engineering",
+      "Sentence Transformers", "Semantic Search",
+      "FAISS", "ChromaDB", "LangChain", "LlamaIndex"
+    ],
   },
   {
-    title: "LLM Applications",
-    skills: ["RAG", "LangChain", "LlamaIndex", "Embedding Models", "Semantic Search", "Vector Databases"],
+    title: "Computer Vision & Audio AI",
+    skills: [
+      "OpenCV", "TorchVision", "Object Detection",
+      "Image Segmentation", "Face Recognition",
+      "Librosa", "MFCC", "Log-Mel Spectrograms",
+      "Audio Processing"
+    ],
   },
   {
-    title: "Data & Tools",
-    skills: ["NumPy", "Pandas", "MySQL", "SQLAlchemy", "Git", "GitHub", "Streamlit", "Power BI"],
+    title: "Tools & Deployment",
+    skills: [
+      "Git", "GitHub", "FastAPI", "Streamlit", "Docker"
+    ],
   },
 ];
+
 
 const certifications = [
   {
